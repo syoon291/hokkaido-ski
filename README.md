@@ -2,13 +2,19 @@
 
 **[Open the ski planner](https://syoon291.github.io/hokkaido-ski/)**
 
-Compare a long weekend in Niseko, Otaru or Sapporo. Pick a stay, check the drive to the lifts and see the trip cost in yen and US dollars. The estimates use public offers checked on December 30, 2026. Recheck live inventory and conditions before booking.
+Compare a January 16–19, 2027 ski weekend for three adults. The estimate includes round-trip flights, three nights with lodging tax, two ski days with lifts and rental gear, and any extras you enter. Car rental, fuel, tolls, parking and meals appear separately for reference. Prices show yen and approximate US dollars. The estimates use public offers checked on December 30, 2026. Recheck live inventory and conditions before booking.
 
 [Stays](https://syoon291.github.io/hokkaido-ski/#stays) · [Map](https://syoon291.github.io/hokkaido-ski/#map) · [Flights](https://syoon291.github.io/hokkaido-ski/#flights) · [Budget](https://syoon291.github.io/hokkaido-ski/#budget)
 
+## Browse by resort
+
+[Hirafu](https://syoon291.github.io/hokkaido-ski/#stays?resort=hirafu) · [Annupuri](https://syoon291.github.io/hokkaido-ski/#stays?resort=annupuri) · [Kokusai](https://syoon291.github.io/hokkaido-ski/#stays?resort=kokusai) · [Teine](https://syoon291.github.io/hokkaido-ski/#stays?resort=teine) · [Asari](https://syoon291.github.io/hokkaido-ski/#stays?resort=asari)
+
+Sort by driving distance or price. Tap a distance to see the route, or choose **Hide map** for more room. Some stays serve multiple resorts. Airbnb routes use nearby stations until the host supplies an address. **Use this stay** updates the plan and its ski base.
+
 ## Share a route
 
-Choose **Share plan → Copy review link** to share your selections. Each person can explore their own version. The link includes the dates, stay, mountain, flights, car, clothing option and exchange rate. Custom amounts and checkmarks stay in your browser. Anyone with a link can read the selections it contains.
+Choose **Share plan → Copy review link** to share your selections. From **Stays**, the link opens the resort you are viewing. Each person can explore their own version. The link includes the dates, stay, mountain, flights, car, clothing option and exchange rate. Custom amounts and checkmarks stay in your browser. Anyone with a link can read the selections it contains.
 
 ## Run the guide
 
