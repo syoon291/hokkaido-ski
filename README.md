@@ -2,7 +2,7 @@
 
 **[Open the ski planner](https://syoon291.github.io/hokkaido-ski/)**
 
-Compare a January 16–19, 2027 ski weekend for three adults. The estimate includes round-trip flights, three nights with lodging tax, two ski days with lifts and rental gear, and any extras you enter. Car rental, fuel, tolls, parking and meals appear separately for reference. Prices show yen and approximate US dollars. The estimates use public offers checked on December 30, 2026. Recheck live inventory and conditions before booking.
+Compare a January 16–19, 2027 ski weekend for three adults. The estimate covers **round-trip flights and three nights with lodging tax**. Lift passes, gear, optional outerwear, car rental, fuel, tolls, parking, meals and other costs you enter appear separately under **Outside the estimate**. Prices show yen and approximate US dollars. The estimates use public offers checked on December 30, 2026. Recheck live inventory and conditions before booking.
 
 [Stays](https://syoon291.github.io/hokkaido-ski/#stays) · [Map](https://syoon291.github.io/hokkaido-ski/#map) · [Flights](https://syoon291.github.io/hokkaido-ski/#flights) · [Budget](https://syoon291.github.io/hokkaido-ski/#budget)
 
