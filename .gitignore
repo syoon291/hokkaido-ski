@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/preview.jpg
+!/README.md
+!/licenses/
+/licenses/*
+!/licenses/Inter.txt
+!/licenses/InstrumentSerif.txt
+!/licenses/Leaflet.txt
